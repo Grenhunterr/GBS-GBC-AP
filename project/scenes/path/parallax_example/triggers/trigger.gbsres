@@ -12,6 +12,40 @@
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "18"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "18",
+              "value": {
+                "type": "number",
+                "value": 4
+              }
+            },
+            "id": "a7f7eee1-56f3-49e1-b75c-6a0355d05d46"
+          }
+        ],
+        "false": []
+      },
+      "id": "86904c53-2750-40ac-ab27-39cef6c2fe8a"
+    },
+    {
       "command": "EVENT_SWITCH_SCENE",
       "args": {
         "sceneId": "f8f027ef-b818-4038-9eda-0ac477facb41",

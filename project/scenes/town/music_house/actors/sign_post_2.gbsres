@@ -29,6 +29,74 @@
           "This keyboard plays \na song with echo effect"
         ]
       }
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 7
+              }
+            },
+            "id": "5d2a24d2-7cfc-4682-bd4d-338cd1093db6"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "47"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Hint sent for \nFlower Lady!\nCheck your client!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "6845dca5-d9d8-472a-93a7-81889d878516",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "0c5480b2-e1e4-4761-927a-22b415e464bc"
+                }
+              ],
+              "false": []
+            },
+            "id": "1954c64c-744f-4118-b301-54feb9ad88e7"
+          }
+        ]
+      },
+      "id": "b66427f3-8df3-4ce1-8f73-0a52e67a4710"
     }
   ],
   "startScript": [],

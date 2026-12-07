@@ -33,6 +33,17 @@
         "effect": 3
       },
       "id": "b2bd1d12-fa95-4634-ac38-033694ef51dc"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 40
+        }
+      },
+      "id": "fe7055bb-1e24-4385-9c68-cdf5ec308c99"
     }
   ],
   "startScript": [],

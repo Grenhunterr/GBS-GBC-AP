@@ -14,13 +14,13 @@
     {
       "command": "EVENT_SET_VALUE",
       "args": {
-        "variable": "32",
+        "variable": "52",
         "value": {
           "type": "number",
-          "value": 1
+          "value": 2
         }
       },
-      "id": "dd857c39-b8aa-4518-8d5c-c327aa6a5fc2"
+      "id": "81e3378c-d399-4238-9415-e283f3e52783"
     },
     {
       "command": "EVENT_PLATFORMER_STATE_SET",

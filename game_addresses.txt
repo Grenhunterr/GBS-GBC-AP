@@ -1,0 +1,40 @@
+Quest1 = 0419
+Quest2 = 041B
+Quest3 = 041D
+Quest4 = 041F
+Quest5 = 0421
+Quest6 = 0423
+Quest7 = 0425
+Quest8 = 0427
+Quest9 = 0429
+Quest10 = 042B
+Quest11 = 042D
+
+Cat = 0449
+Ice Block = 044B
+Radio = 044D
+Sage = 044F
+Duck = 0451
+Dog = 0453
+Flower Lady = 0455
+Turnips = 0457
+Rocket Ship = 0459
+House = 045D
+Hider = 045B
+
+Goal = 0441
+Percentage to Goal = 0445
+
+deathlink = 0447
+health = 043B
+
+current room = 045F
+
+interact variable = 0465
+space variable = 0467
+signpost = 0461
+hint send to client = 0463
+turnip kill = 0469   
+
+
+

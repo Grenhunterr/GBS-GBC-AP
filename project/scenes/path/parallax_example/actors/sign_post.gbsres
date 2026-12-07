@@ -44,6 +44,65 @@
         "customEventId": "0ba429f9-cee0-4a73-9cf4-0148b6989b36"
       },
       "id": "2bc4f24e-0fc2-42bc-8aea-8e0a3a88f270"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "48",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      },
+      "id": "e144e1df-0516-408d-a8d0-edae7ea1914f"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "47"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Hint sent for Cat!\nCheck your client!"
+              ],
+              "__section": "text",
+              "avatarId": "6845dca5-d9d8-472a-93a7-81889d878516",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "aa3423d7-babe-40c2-aff4-d13d7ddfaa46"
+          }
+        ],
+        "false": []
+      },
+      "id": "8431f523-e883-45c3-b6e4-d524744708d0"
     }
   ],
   "startScript": [],

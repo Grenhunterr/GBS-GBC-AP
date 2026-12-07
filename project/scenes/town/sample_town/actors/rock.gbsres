@@ -27,6 +27,17 @@
       "args": {
         "continue": false
       }
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 34
+        }
+      },
+      "id": "624db2b3-f20f-459f-b9ae-36bdcc779199"
     }
   ],
   "startScript": [],

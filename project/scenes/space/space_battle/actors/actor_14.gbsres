@@ -19,7 +19,18 @@
   "persistent": false,
   "collisionGroup": "1",
   "collisionExtraFlags": [],
-  "prefabScriptOverrides": {},
+  "prefabScriptOverrides": {
+    "648e6cbb-e0ef-4488-8088-617159111b92": {
+      "id": "648e6cbb-e0ef-4488-8088-617159111b92",
+      "args": {
+        "variable": "50",
+        "value": {
+          "type": "number",
+          "value": 59
+        }
+      }
+    }
+  },
   "script": [
     {
       "id": "91875370-e11c-4d35-b666-b24615fc3807",

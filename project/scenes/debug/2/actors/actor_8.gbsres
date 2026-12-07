@@ -1,0 +1,37 @@
+{
+  "_resourceType": "actor",
+  "id": "6653bade-97b8-4c5c-b969-01d3e13dd47b",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "8cb9c002-1abc-458c-9588-9b55af8efb08",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_55",
+  "script": [
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "49"
+      },
+      "id": "db2c492d-7cd8-46c7-97bd-5efe52bd952d"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 7,
+  "y": 9,
+  "_index": 7
+}

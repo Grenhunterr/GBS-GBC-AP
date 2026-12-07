@@ -22,7 +22,60 @@
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [],
-  "updateScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "gte",
+          "valueA": {
+            "type": "variable",
+            "value": "32"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "32",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "28cd8c1d-6357-454a-b28a-bed96c8599f1"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "18",
+              "value": {
+                "type": "number",
+                "value": 5
+              }
+            },
+            "id": "372c2c21-fa73-4468-a924-7168c093de39"
+          },
+          {
+            "command": "EVENT_PLATFORMER_STATE_SET",
+            "args": {
+              "state": "blank"
+            },
+            "id": "d768c9c2-ed99-4000-9706-b9f8f7b03d7f"
+          }
+        ],
+        "false": []
+      },
+      "id": "3c49c8bd-21c0-4c9d-bd27-d74e4bb0816f"
+    }
+  ],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

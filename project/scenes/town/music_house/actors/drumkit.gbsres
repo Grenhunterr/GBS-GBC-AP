@@ -97,6 +97,17 @@
         ]
       },
       "id": "2490432a-9b32-477e-b08e-de8e2e1dc374"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 45
+        }
+      },
+      "id": "34ebace6-172b-4f95-941f-ae36d9344945"
     }
   ],
   "startScript": [],

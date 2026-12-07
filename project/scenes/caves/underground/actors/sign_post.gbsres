@@ -49,6 +49,74 @@
           "value": 18
         }
       }
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 2
+              }
+            },
+            "id": "d7c61e9d-43dc-4887-b6d5-8eb087985b4e"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "47"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Hint sent for \nIce Block!\nCheck your client!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "6845dca5-d9d8-472a-93a7-81889d878516",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "8b3d53d7-d579-4de6-b697-ceb6b3d799d1"
+                }
+              ],
+              "false": []
+            },
+            "id": "8b9e7f1f-1d0e-426c-b5df-3be22e25e0ba"
+          }
+        ]
+      },
+      "id": "5592bfca-7e31-4db9-8203-df0739581392"
     }
   ],
   "startScript": [],

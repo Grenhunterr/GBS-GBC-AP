@@ -29,6 +29,74 @@
           "This drumkit plays \na song with a drum base"
         ]
       }
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 9
+              }
+            },
+            "id": "3145db16-6e8d-4c9a-925f-5fc5f13d6aca"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "47"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Hint sent for \nRocket Ship!\nCheck your client!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "6845dca5-d9d8-472a-93a7-81889d878516",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "62be2f17-b572-4e8f-8f95-2158f2cb041f"
+                }
+              ],
+              "false": []
+            },
+            "id": "3330e543-144f-421d-bcb2-e1f634994d40"
+          }
+        ]
+      },
+      "id": "fe8f094a-95f9-4399-82ce-e04aa91eb344"
     }
   ],
   "startScript": [],

@@ -210,6 +210,17 @@
   ],
   "hit1Script": [
     {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "0",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "19b15d41-7058-413f-9583-2eee9fb57163"
+    },
+    {
       "id": "31f9ba45-7597-4473-b7a1-ad374e6b8839",
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {

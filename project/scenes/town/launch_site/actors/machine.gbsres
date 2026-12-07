@@ -28,6 +28,17 @@
         "text": "BEEP... BOOP...",
         "avatarId": ""
       }
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 36
+        }
+      },
+      "id": "8c735e0a-0721-42a0-abbc-5b6f75d08b62"
     }
   ],
   "startScript": [],

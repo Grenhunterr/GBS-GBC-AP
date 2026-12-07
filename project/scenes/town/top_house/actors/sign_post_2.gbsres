@@ -27,6 +27,74 @@
       "args": {
         "text": "Add backgrounds to\nassets/backgrounds"
       }
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "48",
+              "value": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "ca3413d4-b294-4395-9bec-16909f91f16b"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "47"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Hint sent for Radio!\nCheck your client!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "6845dca5-d9d8-472a-93a7-81889d878516",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "8581a340-b4b2-4a69-8311-8df850617dd6"
+                }
+              ],
+              "false": []
+            },
+            "id": "e7025991-f76c-42a6-9f41-390e6b420dec"
+          }
+        ]
+      },
+      "id": "49b819ff-2614-40b5-9ed0-1c52128188b8"
     }
   ],
   "startScript": [],
